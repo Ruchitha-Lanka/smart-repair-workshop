@@ -1,0 +1,8 @@
+[
+    {
+        "payment_id": "P001",
+        "job_card_id": "J001",
+        "amount": 1020.0,
+        "payment_date": "2026-12-13"
+    }
+]

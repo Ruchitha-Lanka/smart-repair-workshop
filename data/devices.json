@@ -1,0 +1,9 @@
+[
+    {
+        "device_id": "D001",
+        "customer_id": "C001",
+        "device_type": "Laptop",
+        "brand": "HP",
+        "model": "intel 15"
+    }
+]

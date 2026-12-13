@@ -1,0 +1,15 @@
+[
+    {
+        "job_card_id": "J001",
+        "customer_id": "C001",
+        "device_id": "D001",
+        "problem": "laptop is not charging",
+        "received_date": "2026-12-13",
+        "status": "Completed",
+        "technician_id": "T001",
+        "diagnosis": "Laptop port is not working",
+        "labour_charge": 800.0,
+        "spare_parts_charge": 200.0,
+        "other_charge": 20.0
+    }
+]
